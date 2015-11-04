@@ -6,3 +6,6 @@ Es geht bei dem Spiel um das Steuern und Managen eines U-Boots auf dem Saturn-Mo
 
 #### Regeln
 Der Code wird nach festen [Coding-Guidelines](https://github.com/ProjectDOVE/ProjectDOVE/wiki/Coding-Guidelines) erstellt. Daran hat sich jeder Teilnehmer zu halten. 
+
+#### Entwicklungsumgebung
+Das Spiel wird in erster Linie in PHP entwickelt und setzt bei der Kommunikation mit dem Server, speziell für den Echtzeitanteil auf AJAX/Websockets.
