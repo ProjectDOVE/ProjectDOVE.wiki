@@ -10,3 +10,4 @@ Der Code wird nach festen [Coding-Guidelines](https://github.com/ProjectDOVE/Pro
 #### Entwicklungsumgebung
 Das Spiel wird in erster Linie in PHP entwickelt und setzt bei der Kommunikation mit dem Spieleserver, speziell für den Echtzeitanteil, auf AJAX/Websockets.
 Als [Template Engine](https://github.com/ProjectDOVE/ProjectDOVE/wiki/Template-Engine) wird Mustache verwendet.
+Für die 3D Darstellung kommt three.js zum Einsatz. 
