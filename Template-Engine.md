@@ -1,0 +1,1 @@
+Als Template-Engine kommt Mustache zum Einsatz. Damit werden zwei Layouts definiert. Ein pageLayout und ein gameLayout.
