@@ -9,3 +9,4 @@ Der Code wird nach festen [Coding-Guidelines](https://github.com/ProjectDOVE/Pro
 
 #### Entwicklungsumgebung
 Das Spiel wird in erster Linie in PHP entwickelt und setzt bei der Kommunikation mit dem Spieleserver, speziell für den Echtzeitanteil, auf AJAX/Websockets.
+Als Template-Engine wird Mustache verwendet.
