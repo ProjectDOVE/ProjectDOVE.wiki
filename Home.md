@@ -2,7 +2,7 @@
 Hier sollen alle Informationen gesammelt werden, die es einem Neueinsteiger einfacher machen sich in dem Projekt zurechtzufinden und einem "alten Hasen" helfen, den Weg zurück ins Projekt zu finden.
 
 #### Spielidee
-
+Es geht bei dem Spiel um das Steuern und Managen eines U-Boots auf dem Mond Enceladus. Dabei steuert der Spieler das U-Boot durch die Wasserwelt und kann dort Aufträge abwickeln, die ihm den Fortschritte in der Entwicklung seines persönlichen Umfelds helfen.
 
 #### Regeln
 Der Code wird nach festen [Coding-Guidelines](https://github.com/ProjectDOVE/ProjectDOVE/wiki/Coding-Guidelines) erstellt. Daran hat sich jeder Teilnehmer zu halten. 
