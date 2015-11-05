@@ -14,6 +14,6 @@ Folgende Bestandteile sind bis jetzt definiert.
  * Echtzeitanteil basierend auf AJAX/Websockets.
  * Als Datenbank wird erstmal MySQL verwendet.
  * Als [Template Engine](https://github.com/ProjectDOVE/ProjectDOVE/wiki/Template-Engine) wird Mustache verwendet. 
- * Für die 3D Darstellung kommt three.js zum Einsatz.
+ * Für die [3D Darstellung](https://github.com/ProjectDOVE/ProjectDOVE/wiki/3D-mit-WebGL) kommt three.js zum Einsatz.
  * Allgemeines Framework ist slim.
 
