@@ -12,6 +12,7 @@ Folgende Bestandteile sind bis jetzt definiert.
 
  * Hauptentwicklung auf der Spieleserver Seite in PHP.
  * Echtzeitanteil basierend auf AJAX/Websockets.
+ * Als Datenbank wird erstmal MySQL verwendet.
  * Als [Template Engine](https://github.com/ProjectDOVE/ProjectDOVE/wiki/Template-Engine) wird Mustache verwendet. 
  * Für die 3D Darstellung kommt three.js zum Einsatz.
  * Allgemeines Framework ist slim.
